@@ -12,7 +12,7 @@ criar_conta_steps = [
 
             {
                 "text": "Sim, já separei",
-                "next step": "CU_CC_05"
+                "next step": "CU_CC_04"
             },
 
             {
@@ -43,7 +43,7 @@ criar_conta_steps = [
 
             {
                 "text": "Não, obrigado",
-                "next step": "CU_CC_05"
+                "next step": "CU_CC_04"
             },
 
             {
@@ -60,33 +60,7 @@ criar_conta_steps = [
         "code": "CU_CC_03",
         "service_name": "CadÚnico",
         "message": "Separe RG, CPF e Certidão de nascimento ou casamento de todos os membros familiares, e um comprovante ou declaração de residência.",
-        "next step": "CU_CC_05"
-
-    },
-
-    {
-
-        "code": "CU_CC_05",
-        "service_name": "CadÚnico",
-        "message": "Quer ver o vídeo de como criar a sua conta?",
-        "options": [
-
-            {
-                "text": "Sim, ver o vídeo",
-                "next step": "CU_CC_04"
-            },
-
-            {
-                "text": "Não, obrigado",
-                "next step": "CU_CC_06"
-            },
-
-            {
-                "text": "Voltar à pergunta anterior",
-            },
-
-
-        ]
+        "next step": "CU_CC_04"
 
     },
 
@@ -170,24 +144,9 @@ criar_conta_steps = [
 
     },
 
-    {
-
-        "code": "CU_CC_06",
-        "service_name": "CadÚnico",
-        "message": "Espero ter ajudado! Se precisar novamente, estarei por aqui. Até a próxima!",
-        "options": [
-
-            {
-                "text": "Voltar para a página inicial",
-                "next step": "MENU"
-            },
-
-
-        ]
-
-    },
-
 ]
+
+step.delete_many({"code": {"$in": ["CU_CC_05", "CU_CC_06"]}})
 
 for documento in criar_conta_steps:
     step.update_one(
