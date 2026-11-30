@@ -75,12 +75,12 @@ create_account_steps = [
 
             {
                 "text": "Sim, ver tutorial",
-                "next step": "AM_OFM_01"
+                "next step": "AM_CC_11"
             }, 
 
             {
                 "text": "Não, obrigado",
-                "next step": "AM_CC_04"
+                "next step": "AM_CC_02"
             }, 
 
             {
@@ -89,6 +89,16 @@ create_account_steps = [
 
 
         ]
+
+    },
+
+    {
+
+        "code": "AM_CC_11",
+        "service_name": "Atende+",
+        "message": "Abaixo, você encontrará um vídeo com o passo a passo para obter a sua ficha médica no site do Atende+.",
+        "video_path": "videos/Obter_ficha_medica_atende_mais.mp4",
+        "next step": "AM_CC_02"
 
     },
 

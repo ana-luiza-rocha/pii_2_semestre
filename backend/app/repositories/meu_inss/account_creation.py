@@ -154,7 +154,7 @@ account_creation_steps = [
 
             {
                 "text": "Continuar",
-                "next step": "MI_CC_07"
+                "next step": "MI_CC_21"
             }, 
 
             {
@@ -176,7 +176,7 @@ account_creation_steps = [
 
             {
                 "text": "Continuar",
-                "next step": "MI_CC_07"
+                "next step": "MI_CC_21"
             }, 
 
             {
@@ -194,7 +194,95 @@ account_creation_steps = [
         "service_name": "Meu INSS",
         "message": "Certo! Abaixo, você encontrará um vídeo com o passo a passo para baixar o aplicativo Meu INSS no iPhone.",
         "video_path": "videos/Baixar_meu_inss_apple.mp4",
-        "next step": "MI_CC_07"
+        "next step": "MI_CC_21"
+
+    },
+
+    {
+
+        "code": "MI_CC_21",
+        "service_name": "Meu INSS",
+        "message": "Você já tem conta no Gov.br?",
+        "options": [
+
+            {
+                "text": "Sim, já tenho",
+                "next step": "MI_CC_20"
+            },
+
+            {
+                "text": "Não tenho",
+                "next step": "MI_CC_24"
+            },
+
+            {
+                "text": "Voltar à pergunta anterior",
+            },
+
+
+        ]
+
+    },
+
+    {
+
+        "code": "MI_CC_24",
+        "service_name": "Meu INSS",
+        "message": "Quer ver o vídeo de como criar a conta do Gov.br?",
+        "options": [
+
+            {
+                "text": "Sim, ver o vídeo",
+                "next step": "MI_CC_23"
+            },
+
+            {
+                "text": "Não, obrigado",
+                "next step": "MI_CC_20"
+            },
+
+            {
+                "text": "Voltar à pergunta anterior",
+            },
+
+
+        ]
+
+    },
+
+    {
+
+        "code": "MI_CC_23",
+        "service_name": "Meu INSS",
+        "message": "Ótimo! Abaixo, você encontrará um vídeo com o passo a passo para criar sua conta no Gov.br.",
+        "video_path": "videos/Criar_conta_gov.mp4",
+        "next step": "MI_CC_20"
+
+    },
+
+    {
+
+        "code": "MI_CC_22",
+        "service_name": "Meu INSS",
+        "message": "Você quer ajuda para fazer login?",
+        "options": [
+
+            {
+                "text": "Sim, quero ajuda",
+                "next step": "MI_CC_20"
+            },
+
+            {
+                "text": "Não, obrigado",
+                "next step": "MI_CC_06"
+            },
+
+            {
+                "text": "Voltar à pergunta anterior",
+            },
+
+
+        ]
 
     },
 

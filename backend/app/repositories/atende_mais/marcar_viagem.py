@@ -53,7 +53,7 @@ marcar_viagem_steps = [
 
             {
                 "text": "Não, obrigado",
-                "next step": "AM_CC_04"
+                "next step": "AM_MV_02"
             },
 
             {
