@@ -107,7 +107,7 @@ account_creation_steps = [
 
         "code": "MI_CC_08",
         "service_name": "Meu INSS",
-        "message": "Ótimo! No vídeo, você verá passo a passo como entrar na sua conta Gov.br pelo aplicativo.",
+        "message": "Ótimo! No vídeo, você verá passo a passo como criar conta no Gov.br pelo aplicativo.",
         "video_path": "videos/Criar_conta_gov.mp4",
         "next step": "MI_CC_20"
 
